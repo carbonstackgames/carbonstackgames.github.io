@@ -1,0 +1,16 @@
+{
+  "games": [
+    {
+      "id": "pure-sudoku",
+      "title": "Pure Sudoku",
+      "tagline": "A clean, modern, distraction-free Sudoku experience with handcrafted puzzles and zero clutter.",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.puzzlefactory.sudoku"
+    }
+  ],
+  "betaBanner": {
+    "enabled": false,
+    "title": "Join Our Next Game Beta!",
+    "description": "We are crafting our next puzzle adventure. Join our closed testing program to help shape the future of Carbon Stack Games.",
+    "optInUrl": "https://play.google.com/apps/testing/com.puzzlefactory.nextgame"
+  }
+}
